@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Streamlit
+.streamlit/
+secrets.toml
+
+# Machine Learning / Data Science
+*.csv
+*.dat
+*.out
+*.log
+model.pkl
+data/
+results/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# MacOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
